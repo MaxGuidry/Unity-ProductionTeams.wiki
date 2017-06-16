@@ -2,10 +2,10 @@
 Welcome to the Main menu user guide. 
 Here on our main menu screen there are quite a few different features including:
 
->Start- Allows user to start the game.
+||Start- Allows user to start the game.
 
->Instructions- This button will display a text box with instructions and user keys in the application
+||Instructions- This button will display a text box with instructions and user keys in the application
 
->Credits- This button also displays a text box with the team of students that developed the application.
+||Credits- This button also displays a text box with the team of students that developed the application.
 
->Exit - This button will close the application but we all know you don't want to.
+||Exit - This button will close the application but we all know you don't want to.
