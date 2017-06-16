@@ -9,7 +9,7 @@ Here are few things I have done to contribute to this project:
 || Setup UI Scripts for the Menus
 
 
-** This is an example of some of the code that I wrote for this project
+** This is an example of some code that I wrote for this project
 
 #+BEGIN_EXAMPLE
 public class FireBallBehaviour : MonoBehaviour
